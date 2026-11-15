@@ -1,7 +1,7 @@
 <h1 align="center">I'm Luís Oliveira</h1>
 <h3 align="center">IT Enginner and Machine Learning Enthusiast</h3>
 
-- 🔭 I´m currently on my **first year on Msc** of **Engineering and Management of Information Systems at Universidade do Minho!**
+- 🔭 I´m currently on my **second year on Msc** of **Engineering and Management of Information Systems at Universidade do Minho!**
 
 - 🌱 I’m currently learning **Python, Data Analytics and Jupyter Notebook!**
 
